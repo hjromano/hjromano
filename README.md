@@ -1,14 +1,14 @@
 # Olá, eu sou o Higor Romano! 👋
 
-Desenvolvedor de Software em formação pelo **Senai São Paulo**, com foco em desenvolvimento **Back-end com Java** e construção de aplicações **Web**.
+Desenvolvedor de Software em formação pela **Udemy**, com foco em desenvolvimento **Back-end** e construção de aplicações **Web**.
 
-Atualmente, dedico meus estudos à criação de sistemas práticos, aplicando conceitos de Orientação a Objetos, bancos de dados relacionais e interfaces responsivas, buscando minha primeira oportunidade como **Desenvolvedor Júnior** ou **Estagiário**.
+Atualmente, aplico conhecimentos em Orientação a Objetos, bancos de dados relacionais e interfaces responsivas no desenvolvimento de sistemas práticos e escaláveis, com foco em código limpo e resolução eficiente de problemas.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
 
-* **Back-end & Banco de Dados:** `Java` • `Python` • `MySQL`
+* **Back-end & Banco de Dados:** `Java` • `PHP` • `Python` • `MySQL`
 * **Front-end:** `HTML5` • `CSS3` • `JavaScript`
 * **Ferramentas & Versionamento:** `Git` • `GitHub` • `Apache NetBeans` • `VS Code`
 
